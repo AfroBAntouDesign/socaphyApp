@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["./_next/static/chunks/0.xafy.s76zuo.js","./_next/static/chunks/0d3tkj33oycf2.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"children":[["$","h1",null,{"children":"Liste des praticiens"}],["$","p",null,{"children":"Contenu de la page..."}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"PFFcZ2VhwGve_F3u2mN7f"}
+4:null
